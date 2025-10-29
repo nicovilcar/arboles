@@ -1,1 +1,2 @@
 # arboles
+. En este caso debemos cargar un árbol con nombres de países de manera desordenada (21 como máximo). Luego los tendremos que listar de manera ordenada y además eliminar uno de los países elegido por el usuario –si el mismo se en- cuentra en el árbol–. Finalmente hay que modificar el nodo con valor “Tailanda” –suponiendo que el mismo esta– porque fue mal cargado por “Tailandia” y por último volver a listar el contenido del árbol para verificar que los cambios se hayan realizado de manera correcta
